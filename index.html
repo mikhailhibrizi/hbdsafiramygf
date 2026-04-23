@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Safira Thalita Putri</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Audio Player -->
+    <audio id="bgMusic" loop>
+        <source src="music/youre-still-the-one.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Scene Container -->
+    <div id="sceneContainer">
+        
+        <!-- Opening Cinematic Scene -->
+        <section id="openingScene" class="scene active">
+            <div class="particle-container" id="particleContainer"></div>
+            <div class="cinematic-text">
+                <h1 class="fade-text" data-delay="0">A Special Day...</h1>
+                <h2 class="fade-text" data-delay="2000">For Someone Special</h2>
+                <h3 class="fade-text" data-delay="4000">24 April 2026</h3>
+            </div>
+        </section>
+
+        <!-- Landing Scene -->
+        <section id="landingScene" class="scene">
+            <div class="animated-gradient"></div>
+            <div class="floating-hearts" id="floatingHearts"></div>
+            <div class="landing-content">
+                <h1 class="main-title">Happy Birthday</h1>
+                <h2 class="name-title">Safira Thalita Putri</h2>
+                <button class="enter-btn" onclick="nextScene()">Enter Our Story</button>
+            </div>
+        </section>
+
+        <!-- Message Scene -->
+        <section id="messageScene" class="scene">
+            <div class="message-container">
+                <div class="typing-text" id="typingText"></div>
+                <div class="message-nav">
+                    <button class="msg-btn" onclick="previousMessage()">←</button>
+                    <button class="msg-btn" onclick="nextMessage()">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memory Gallery Scene -->
+        <section id="galleryScene" class="scene">
+            <div class="gallery-container">
+                <h2 class="gallery-title">Our Beautiful Memories</h2>
+                <div class="polaroid-gallery" id="polaroidGallery"></div>
+            </div>
+        </section>
+
+        <!-- Interactive Moments Scene -->
+        <section id="interactiveScene" class="scene">
+            <div class="interactive-container">
+                <h2 class="interactive-title">Click the Hearts ❤️</h2>
+                <div class="heart-notes" id="heartNotes"></div>
+            </div>
+        </section>
+
+        <!-- Final Cinematic Scene -->
+        <section id="finalScene" class="scene">
+            <div class="final-particles" id="finalParticles"></div>
+            <div class="final-content">
+                <h1 class="final-text" data-delay="0">Terima kasih sudah hadir di hidup aku</h1>
+                <h2 class="final-text" data-delay="2000">Aku bangga punya kamu</h2>
+                <h3 class="final-text" data-delay="4000">Dan semoga...</h3>
+                <h4 class="final-text" data-delay="6000">Aku masih jadi bagian dari cerita kamu</h4>
+                <div class="love-text final-text" data-delay="8000">I Love You, Always</div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Music Controls -->
+    <div class="music-controls">
+        <button id="musicToggle" onclick="toggleMusic()">🎵</button>
+    </div>
+
+    <!-- Modal for Fullscreen Images -->
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+        <div id="modalCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
